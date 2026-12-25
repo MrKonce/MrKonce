@@ -31,9 +31,9 @@
 | Category | Repositories |
 | :--- | :--- |
 | **Automation & Backend** | [`imebotu`](https://github.com/MrKonce/imebotu) · [`python202-library-project`](https://github.com/MrKonce/python202-library-project) |
-| **Algorithms & Simulation** | [`Akbank-Python-ile-Yapay-Zekaya-Giris-Bootcamp`](https://github.com/MrKonce/Akbank-Python-ile-Yapay-Zekaya-Giris-Bootcamp) |
-| **Computer Vision & ML** | [`aygazgoruntuisleme`](https://github.com/MrKonce/aygazgoruntuisleme) · [`Akbank-Makine-renmesi-Bootcamp-Yeni-Nesil-Proje-Kamp-`](https://github.com/MrKonce/Akbank-Makine-renmesi-Bootcamp-Yeni-Nesil-Proje-Kamp-) |
-| **Financial Time-Series & Data** | [`Btc_Hareket_Analizcisi`](https://github.com/MrKonce/Btc_Hareket_Analizcisi) · [`AygazVeriAnaliziBootcamp`](https://github.com/MrKonce/AygazVeriAnaliziBootcamp) |
+| **Algorithms & Simulation** | [`metro-route-bfs-simulation`](https://github.com/MrKonce/metro-route-bfs-simulation) |
+| **Computer Vision & ML** | [`animal-image-classification-cv`](https://github.com/MrKonce/animal-image-classification-cv) · [`california-housing-ml`](https://github.com/MrKonce/california-housing-ml) |
+| **Financial Time-Series & Data** | [`btc-price-timeseries-analysis`](https://github.com/MrKonce/btc-price-timeseries-analysis) · [`AygazVeriAnaliziBootcamp`](https://github.com/MrKonce/AygazVeriAnaliziBootcamp) |
 
 ---
 
